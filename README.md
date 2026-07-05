@@ -1,4 +1,4 @@
-# Sterling &amp; Vane LLP, a world-class law firm website
+# Sterling &amp; Vane LLP, a law firm website
 
 A dark, editorial, "quiet luxury" website for a high-stakes trial firm, built as a flagship portfolio piece and a rebrandable template for premium legal clients. **Sterling &amp; Vane** is a fictional New York firm created for the demo.
 
@@ -65,13 +65,7 @@ The site uses **free, commercial-license stock**: real legal-setting photography
 
 Single HTML file. Inline CSS and JavaScript, no frameworks, no build, no backend. Images are free-license stock loaded from their CDNs. Fonts: Playfair Display + Inter. Palette: a dark editorial "quiet luxury" scheme (near-black, warm ivory, restrained gold) with one ivory results section for contrast. Mobile-first, verified zero horizontal overflow from 360px to 1440px, no JavaScript errors.
 
-## Deploy
 
-A `.nojekyll` file is included, so GitHub Pages serves it cleanly.
-
-1. Public repo, upload everything including the hidden `.nojekyll`.
-2. Settings > Pages > Deploy from a branch > `main` > `/root`.
-3. Open the live URL in an Incognito window. The photography loads automatically.
 
 ---
 
