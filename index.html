@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sterling &amp; Vane LLP, trial lawyers for high-stakes disputes</title>
+<meta name="description" content="Sterling & Vane LLP is a New York trial firm handling high-stakes commercial litigation, catastrophic injury, white-collar defense and appeals. Over $2.4 billion recovered and defended. Request a confidential consultation." />
+<meta property="og:title" content="Sterling & Vane LLP" />
+<meta property="og:description" content="Formidable trial counsel for high-stakes disputes. Over $2.4B recovered and defended." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23121418'/%3E%3Ctext x='50' y='70' font-family='Georgia,serif' font-size='58' fill='%23C6A15B' text-anchor='middle'%3ESV%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#121418; --bg2:#0C0E11; --panel:#191C22; --panel2:#21252D;
+  --ivory:#F4EFE6; --cream:#E7E1D4; --muted:#A2A49E; --faint:#71757E;
+  --gold:#C6A15B; --goldx:#DABD80; --golddim:rgba(198,161,91,.14);
+  --ivorybg:#F3EEE4; --ink:#16181D; --inkmuted:#585B62; --inkline:rgba(20,22,26,.12);
+  --line:rgba(244,239,230,.13); --line2:rgba(244,239,230,.26);
+  --display:'Playfair Display',Georgia,serif; --ui:'Inter',system-ui,sans-serif;
+  --maxw:1180px; --ease:cubic-bezier(.22,1,.36,1);
+  --shadow:0 20px 60px rgba(0,0,0,.4);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ivory);font-family:var(--ui);font-weight:400;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:16px}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+button{font-family:inherit;cursor:pointer;color:inherit}
+input,select,textarea{font-family:inherit}
+img{max-width:100%;display:block}
+::selection{background:var(--gold);color:#14161a}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 26px}
+.hidden{display:none!important}
+h1,h2,h3,.serif{font-family:var(--display);font-weight:500;line-height:1.12;letter-spacing:.005em}
+.kicker{font-family:var(--ui);font-size:.72rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;margin-bottom:20px}
+.eyebrow::before{content:"";width:30px;height:1px;background:var(--gold)}
+.muted{color:var(--muted)}.center{text-align:center}
+.imgwrap{position:relative;overflow:hidden;background:linear-gradient(135deg,#20242c,#14171c)}
+.imgwrap img{width:100%;height:100%;object-fit:cover}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--ui);font-weight:600;font-size:.82rem;letter-spacing:.04em;padding:15px 30px;border-radius:2px;border:1px solid transparent;transition:.25s var(--ease);white-space:nowrap;text-transform:uppercase}
+.btn.gold{background:var(--gold);color:#14161a}
+.btn.gold:hover{background:var(--goldx);transform:translateY(-2px)}
+.btn.ghost{background:transparent;border-color:var(--line2);color:var(--ivory)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn.dark{background:var(--ink);color:var(--ivory)}
+.btn.dark:hover{background:#000}
+.btn svg{width:16px;height:16px}
+.textlink{font-family:var(--ui);font-weight:600;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:inline-flex;align-items:center;gap:9px}
+.textlink svg{width:15px;height:15px;transition:.2s}.textlink:hover svg{transform:translateX(5px)}
+
+/* topbar */
+.topbar{background:var(--bg2);border-bottom:1px solid var(--line);font-size:.76rem;color:var(--muted)}
+.topbarin{display:flex;align-items:center;justify-content:space-between;height:40px;gap:16px}
+.topbar a{color:var(--muted);transition:.2s}.topbar a:hover{color:var(--gold)}
+.topbar .tl{display:flex;gap:22px;align-items:center}
+.topbar .tr{display:flex;gap:22px;align-items:center}
+.topbar .tr b{color:var(--ivory);font-weight:600}
+@media(max-width:720px){.topbar .tl{display:none}.topbarin{justify-content:center}}
+
+/* nav */
+header{position:sticky;top:0;z-index:80;background:rgba(18,20,24,.72);backdrop-filter:blur(14px);transition:.35s;border-bottom:1px solid transparent}
+header.solid{background:rgba(12,14,17,.96);border-color:var(--line)}
+nav{display:flex;align-items:center;gap:20px;height:82px}
+.brand{display:flex;flex-direction:column;line-height:1}
+.brand .bn{font-family:var(--display);font-size:1.5rem;letter-spacing:.02em;color:var(--ivory)}
+.brand .bt{font-family:var(--ui);font-size:.58rem;letter-spacing:.36em;text-transform:uppercase;color:var(--gold);margin-top:5px}
+.navlinks{margin-left:auto;display:none;align-items:center;gap:34px}
+.navlinks a{font-size:.82rem;font-weight:500;letter-spacing:.04em;color:var(--cream);transition:.2s;position:relative}
+.navlinks a:hover{color:var(--gold)}
+.navcta{margin-left:auto;display:flex;align-items:center;gap:14px}
+@media(min-width:1000px){.navlinks{display:flex}.navcta{margin-left:0}}
+.burger{display:grid;gap:5px;background:none;border:0;padding:8px}
+.burger span{width:24px;height:1.5px;background:var(--ivory);transition:.3s}
+@media(min-width:1000px){.burger{display:none}}
+@media(max-width:459px){.brand .bn{font-size:1.28rem}.navcta .btn{padding:12px 18px;font-size:.72rem}nav{gap:10px}.navcta .lg{display:none}.navcta .sm2{display:inline}}
+.mobilemenu{position:fixed;inset:0;z-index:90;background:var(--bg2);transform:translateY(-100%);transition:.5s var(--ease);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px}
+.mobilemenu.open{transform:translateY(0)}
+.mobilemenu a{font-family:var(--display);font-size:1.9rem;color:var(--ivory)}
+.mobilemenu a:hover{color:var(--gold)}
+.mobilemenu a.btn{font-family:var(--ui);font-size:.82rem}
+.sm2{display:none}
+.mobilemenu .close{position:absolute;top:26px;right:26px;background:none;border:0;font-size:2.4rem;color:var(--ivory)}
+
+/* hero */
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;padding:80px 0;overflow:hidden;background:var(--bg2)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
+.hero-ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,14,17,.94) 0%,rgba(12,14,17,.82) 45%,rgba(12,14,17,.55) 100%)}
+.hero-content{position:relative;max-width:820px}
+.hero h1{font-size:clamp(2.7rem,6.4vw,5rem);font-weight:500;letter-spacing:0}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero .lead{font-size:1.14rem;color:var(--cream);max-width:600px;margin:26px 0 34px;line-height:1.7}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.herostats{display:flex;flex-wrap:wrap;gap:38px;margin-top:52px;padding-top:34px;border-top:1px solid var(--line)}
+.hs .hn{font-family:var(--display);font-size:2rem;color:var(--gold);line-height:1}
+.hs .hl{font-size:.76rem;color:var(--muted);letter-spacing:.06em;margin-top:8px;text-transform:uppercase}
+.asseen{margin-top:46px}
+.asseen .al{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);margin-bottom:14px}
+.asseen .arow{display:flex;flex-wrap:wrap;gap:12px 30px;align-items:center}
+.asseen .arow span{font-family:var(--display);font-style:italic;font-size:1.05rem;color:var(--muted)}
+
+/* sections */
+.sec{padding:110px 0;position:relative}
+.sec.tight{padding:80px 0}
+.sechead{max-width:640px;margin-bottom:60px}
+.sechead.ctr{margin-left:auto;margin-right:auto;text-align:center}
+.sechead h2{font-size:clamp(2.1rem,4.6vw,3.3rem);margin-top:18px;font-weight:500}
+.sechead p{color:var(--muted);margin-top:18px;font-size:1.06rem}
+.sechead.ctr .eyebrow{justify-content:center}
+
+/* stats band */
+.statband{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line)}
+.statcell{background:var(--panel);padding:38px 24px;text-align:center}
+.statcell .n{font-family:var(--display);font-size:clamp(2.2rem,5vw,3.2rem);color:var(--gold);line-height:1}
+.statcell .l{font-size:.78rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:12px}
+@media(min-width:860px){.statgrid{grid-template-columns:repeat(4,1fr)}}
+
+/* practice areas */
+.pgrid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.parea{background:var(--bg);padding:40px 34px;transition:.35s var(--ease);position:relative}
+.parea:hover{background:var(--panel)}
+.parea .pnum{font-family:var(--display);font-size:.9rem;color:var(--gold);opacity:.6}
+.parea h3{font-size:1.55rem;margin:16px 0 12px;font-weight:500;transition:.3s}
+.parea:hover h3{color:var(--gold)}
+.parea p{font-size:.94rem;color:var(--muted);margin-bottom:20px;line-height:1.7}
+.parea .pl{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);display:inline-flex;align-items:center;gap:8px;opacity:0;transform:translateX(-6px);transition:.3s}
+.parea:hover .pl{opacity:1;transform:none}
+@media(min-width:680px){.pgrid{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.pgrid{grid-template-columns:repeat(3,1fr)}}
+
+/* why / firm */
+.whygrid{display:grid;grid-template-columns:1fr;gap:50px;align-items:center}
+.whyimg{aspect-ratio:4/5;border:1px solid var(--line)}
+.whyimg-wrap{position:relative}
+.whyimg-badge{position:absolute;bottom:-1px;left:-1px;background:var(--gold);color:#14161a;padding:20px 26px;max-width:230px}
+.whyimg-badge .bn{font-family:var(--display);font-size:2.4rem;line-height:1}
+.whyimg-badge .bl{font-size:.76rem;letter-spacing:.04em;margin-top:4px;font-weight:500}
+.checklist{list-style:none;margin-top:28px;display:flex;flex-direction:column;gap:20px}
+.checklist li{display:flex;gap:16px;align-items:flex-start}
+.checklist .ci{color:var(--gold);flex:0 0 auto;margin-top:3px}.checklist .ci svg{width:20px;height:20px}
+.checklist .ct{font-family:var(--display);font-size:1.2rem;margin-bottom:3px}
+.checklist .cd{font-size:.92rem;color:var(--muted);line-height:1.65}
+@media(min-width:920px){.whygrid{grid-template-columns:.85fr 1.15fr;gap:70px}}
+
+/* results (LIGHT) */
+.sec.light{background:var(--ivorybg);color:var(--ink)}
+.sec.light .sechead h2{color:var(--ink)}
+.sec.light .sechead p{color:var(--inkmuted)}
+.verdicts{border-top:1px solid var(--inkline)}
+.verdict{display:grid;grid-template-columns:1fr;gap:6px 30px;padding:28px 0;border-bottom:1px solid var(--inkline);transition:.3s}
+.verdict:hover{padding-left:10px}
+.verdict .vn{font-family:var(--display);font-size:clamp(1.9rem,4vw,2.6rem);color:var(--ink);line-height:1}
+.verdict .vn em{color:var(--gold);font-style:normal}
+.verdict .vd{color:var(--inkmuted);font-size:.98rem}
+.verdict .vt{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
+@media(min-width:760px){.verdict{grid-template-columns:auto 1fr auto;align-items:baseline}.verdict .vt{text-align:right}}
+.sec.light .disclaim{font-size:.8rem;color:var(--inkmuted);margin-top:26px;font-style:italic;opacity:.8}
+
+/* attorneys */
+.atgrid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.attorney{position:relative}
+.attorney .ph{aspect-ratio:3/4;border:1px solid var(--line);margin-bottom:20px;filter:grayscale(1) contrast(1.03);transition:.4s}
+.attorney:hover .ph{filter:grayscale(0)}
+.attorney h3{font-size:1.4rem;font-weight:500}
+.attorney .role{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:8px 0 10px}
+.attorney .cred{font-size:.86rem;color:var(--muted);line-height:1.6}
+@media(min-width:840px){.atgrid{grid-template-columns:repeat(4,1fr)}}
+
+/* testimonials */
+.sec.testi{background:var(--panel)}
+.tcarousel{max-width:840px;margin:0 auto;text-align:center;position:relative;min-height:260px}
+.tslide{display:none;animation:fade .6s var(--ease)}
+.tslide.on{display:block}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.tslide .q{font-family:var(--display);font-size:clamp(1.5rem,3.4vw,2.15rem);line-height:1.4;font-style:italic;color:var(--ivory)}
+.tslide .q::before{content:"\201C";color:var(--gold);margin-right:4px}
+.tslide .q::after{content:"\201D";color:var(--gold);margin-left:2px}
+.tslide .who{margin-top:28px;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.tslide .whorole{font-size:.82rem;color:var(--muted);margin-top:6px;text-transform:none;letter-spacing:0}
+.tdots{display:flex;gap:10px;justify-content:center;margin-top:44px}
+.tdot{width:8px;height:8px;border-radius:50%;background:var(--line2);border:0;transition:.3s;padding:0}
+.tdot.on{background:var(--gold);width:26px;border-radius:4px}
+
+/* recognition */
+.awards{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 44px;align-items:center;margin-top:8px}
+.award{text-align:center}
+.award .an{font-family:var(--display);font-size:1.25rem;color:var(--ivory)}
+.award .al{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:4px}
+
+/* consultation / contact */
+.sec.contact{background:var(--bg2)}
+.cgrid{display:grid;grid-template-columns:1fr;gap:54px}
+.cinfo h2{font-size:clamp(2rem,4.4vw,3rem);font-weight:500;margin-bottom:18px}
+.cinfo .lead{color:var(--muted);font-size:1.05rem;margin-bottom:30px}
+.infoitem{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.infoitem svg{width:20px;height:20px;color:var(--gold);flex:0 0 auto;margin-top:3px}
+.infoitem .il{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
+.infoitem .iv{font-size:1rem;color:var(--ivory);margin-top:3px}
+.cform{background:var(--panel);border:1px solid var(--line);padding:38px 32px}
+.cform h3{font-size:1.5rem;margin-bottom:6px;font-weight:500}
+.cform .cf-sub{font-size:.88rem;color:var(--muted);margin-bottom:26px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:8px}
+.fin{width:100%;background:var(--bg);border:1px solid var(--line2);border-radius:2px;padding:14px 16px;font-size:.95rem;color:var(--ivory);outline:none;transition:.2s}
+.fin:focus{border-color:var(--gold)}
+.fin::placeholder{color:#5c6068}
+select.fin{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23C6A15B' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+textarea.fin{resize:vertical;min-height:90px}
+.cf-thanks{display:none;text-align:center;padding:20px 0}
+.cf-thanks.show{display:block;animation:fade .5s}
+.cf-thanks .tick{color:var(--gold);margin:0 auto 16px;width:52px;height:52px}
+.cf-note{font-size:.76rem;color:var(--faint);margin-top:14px;text-align:center}
+@media(min-width:920px){.cgrid{grid-template-columns:1fr 1fr;gap:64px}}
+
+/* faq */
+.faqwrap{max-width:800px;margin:0 auto}
+.faq{border-bottom:1px solid var(--line)}
+.faq button{width:100%;background:none;border:0;text-align:left;padding:26px 4px;display:flex;justify-content:space-between;gap:20px;align-items:center;font-family:var(--display);font-size:1.2rem;color:var(--ivory)}
+.faq .ic{flex:0 0 auto;width:18px;height:18px;position:relative}
+.faq .ic::before,.faq .ic::after{content:"";position:absolute;background:var(--gold);transition:.3s}
+.faq .ic::before{top:8px;left:0;width:18px;height:1.5px}
+.faq .ic::after{top:0;left:8px;width:1.5px;height:18px}
+.faq.open .ic::after{transform:rotate(90deg);opacity:0}
+.faq .ans{max-height:0;overflow:hidden;transition:.45s var(--ease);color:var(--muted)}
+.faq.open .ans{max-height:240px}
+.faq .ans p{padding:0 4px 26px;font-size:.98rem;line-height:1.7}
+
+/* footer */
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:80px 0 36px}
+.fgrid{display:grid;grid-template-columns:1fr;gap:40px;margin-bottom:50px}
+.fbrand .bn{font-family:var(--display);font-size:1.7rem}
+.fbrand .bt{font-size:.6rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.fbrand p{color:var(--muted);font-size:.92rem;margin-top:18px;max-width:300px;line-height:1.7}
+footer h4{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+footer a{color:var(--muted);display:block;padding:6px 0;font-size:.92rem;transition:.2s}footer a:hover{color:var(--ivory)}
+.fbottom{border-top:1px solid var(--line);padding-top:26px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.78rem;color:var(--faint)}
+.fbottom a{display:inline;color:var(--gold)}
+@media(min-width:820px){.fgrid{grid-template-columns:1.8fr 1fr 1fr 1fr}}
+
+.stickybar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--panel);border-top:1px solid var(--line2);padding:12px 18px;display:flex;gap:12px;align-items:center;justify-content:space-between;transform:translateY(100%);transition:.4s var(--ease)}
+.stickybar.show{transform:translateY(0)}
+.stickybar .st{font-family:var(--display);font-size:1rem}
+@media(min-width:1000px){.stickybar{display:none}}
+.democredit{position:fixed;right:18px;bottom:18px;z-index:75;background:var(--panel);border:1px solid var(--line2);color:var(--muted);font-size:.68rem;letter-spacing:.04em;padding:9px 15px;border-radius:2px;display:flex;align-items:center;gap:7px}
+.democredit b{color:var(--gold);font-weight:600}
+@media(max-width:1000px){.democredit{display:none}}
+
+.reveal{opacity:0;transform:translateY(28px);transition:.8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.hero-bg{opacity:.28}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><div class="topbarin">
+  <div class="tl"><span>New York &middot; Washington, D.C. &middot; London</span></div>
+  <div class="tr"><span>Confidential intake, available 24/7</span><a href="tel:+12125550100"><b>(212) 555 0100</b></a></div>
+</div></div></div>
+
+<header id="header">
+  <div class="wrap"><nav>
+    <a class="brand" href="#top"><span class="bn">Sterling &amp; Vane</span><span class="bt">Attorneys at Law</span></a>
+    <div class="navlinks">
+      <a href="#practice">Practice Areas</a>
+      <a href="#results">Results</a>
+      <a href="#attorneys">Attorneys</a>
+      <a href="#firm">The Firm</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="navcta">
+      <a href="#contact" class="btn gold"><span class="lg">Request Consultation</span><span class="sm2">Consult</span></a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav></div>
+</header>
+
+<div class="mobilemenu" id="mobilemenu">
+  <button class="close" id="menuClose" aria-label="Close">&times;</button>
+  <a href="#practice">Practice Areas</a><a href="#results">Results</a><a href="#attorneys">Attorneys</a><a href="#firm">The Firm</a><a href="#contact" class="btn gold">Request Consultation</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <img class="hero-bg" src="https://images.pexels.com/photos/5673490/pexels-photo-5673490.jpeg?auto=compress&cs=tinysrgb&w=1600&h=1100&fit=crop" alt="" onerror="this.style.display='none'">
+  <div class="hero-ov"></div>
+  <div class="wrap hero-content">
+    <div class="eyebrow"><span class="kicker">New York &middot; Established 1984</span></div>
+    <h1>When everything is <em>on the line.</em></h1>
+    <p class="lead">Sterling &amp; Vane is a trial firm built for high-stakes disputes. For four decades, individuals and global companies have turned to us when the outcome is too important to leave to chance.</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn gold">Request a Consultation</a>
+      <a href="#results" class="btn ghost">View Our Results</a>
+    </div>
+    <div class="herostats">
+      <div class="hs"><div class="hn">$2.4B+</div><div class="hl">Recovered &amp; defended</div></div>
+      <div class="hs"><div class="hn">500+</div><div class="hl">Cases tried to verdict</div></div>
+      <div class="hs"><div class="hn">40</div><div class="hl">Years of advocacy</div></div>
+    </div>
+    <div class="asseen">
+      <div class="al">As seen in</div>
+      <div class="arow"><span>The Wall Street Journal</span><span>The New York Times</span><span>Bloomberg Law</span><span>Reuters</span><span>Law360</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- STAT BAND -->
+<div class="statband"><div class="wrap"><div class="statgrid">
+  <div class="statcell"><div class="n">$2.4B+</div><div class="l">Recovered &amp; defended</div></div>
+  <div class="statcell"><div class="n">500+</div><div class="l">Trials to verdict</div></div>
+  <div class="statcell"><div class="n">97%</div><div class="l">Favorable outcomes</div></div>
+  <div class="statcell"><div class="n">40 yrs</div><div class="l">At the highest level</div></div>
+</div></div></div>
+
+<!-- PRACTICE AREAS -->
+<section class="sec" id="practice">
+  <div class="wrap">
+    <div class="sechead reveal">
+      <div class="eyebrow"><span class="kicker">Practice Areas</span></div>
+      <h2>Counsel for the matters that cannot be lost</h2>
+      <p>We concentrate on complex, high-consequence disputes where experience, judgment and trial readiness decide the result.</p>
+    </div>
+    <div class="pgrid reveal">
+      <div class="parea"><div class="pnum">01</div><h3>Commercial Litigation</h3><p>Bet-the-company disputes, contract and partnership battles, and complex business conflicts before judges and juries.</p><a href="#contact" class="pl">Discuss your matter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="parea"><div class="pnum">02</div><h3>Personal Injury &amp; Catastrophic Loss</h3><p>Serious injury and wrongful death cases pursued relentlessly against corporations and insurers. No fee unless we win.</p><a href="#contact" class="pl">Discuss your matter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="parea"><div class="pnum">03</div><h3>White-Collar Defense</h3><p>Discreet, formidable representation in government investigations, fraud allegations and regulatory enforcement.</p><a href="#contact" class="pl">Discuss your matter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="parea"><div class="pnum">04</div><h3>Employment Disputes</h3><p>Executive separations, discrimination and whistleblower matters, and trade-secret litigation on both sides of the aisle.</p><a href="#contact" class="pl">Discuss your matter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="parea"><div class="pnum">05</div><h3>Appellate Advocacy</h3><p>Persuasive briefing and argument in state and federal appeals, including matters we did not try below.</p><a href="#contact" class="pl">Discuss your matter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="parea"><div class="pnum">06</div><h3>Arbitration &amp; ADR</h3><p>High-value domestic and international arbitration, mediation and confidential dispute resolution.</p><a href="#contact" class="pl">Discuss your matter <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- FIRM / WHY -->
+<section class="sec" id="firm" style="background:var(--panel)">
+  <div class="wrap"><div class="whygrid">
+    <div class="reveal"><div class="whyimg-wrap">
+      <div class="imgwrap whyimg"><img src="https://images.pexels.com/photos/8112110/pexels-photo-8112110.jpeg?auto=compress&cs=tinysrgb&w=800&h=1000&fit=crop" alt="A Sterling &amp; Vane attorney at work" onerror="this.style.display='none'"></div>
+      <div class="whyimg-badge"><div class="bn">1984</div><div class="bl">Four decades in the courtroom</div></div>
+    </div></div>
+    <div class="reveal">
+      <div class="eyebrow"><span class="kicker">The Firm</span></div>
+      <h2 style="font-size:clamp(2rem,4.4vw,3rem);font-weight:500">A different caliber of counsel</h2>
+      <p class="muted" style="margin-top:18px;font-size:1.05rem">Many firms will take your case. Few are built to try it. Sterling &amp; Vane was founded on a simple conviction: that the willingness and ability to win at trial changes every negotiation that comes before it.</p>
+      <ul class="checklist">
+        <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7.4-6.3-4.6L5.7 21.4 8 14 2 9.4h7.6z"/></svg></span><div><div class="ct">Trial-tested, not settlement-dependent</div><div class="cd">Our lawyers have tried hundreds of cases to verdict. Opposing counsel know it, and it shapes every outcome.</div></div></li>
+        <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 7L9 18l-5-5"/></svg></span><div><div class="ct">Senior partners on every matter</div><div class="cd">The lawyer you meet is the lawyer who tries your case. We do not hand your future to a first-year associate.</div></div></li>
+        <li><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><div class="ct">Discreet and responsive</div><div class="cd">High-stakes matters demand confidentiality and urgency. We are reachable when it counts, day or night.</div></div></li>
+      </ul>
+      <a href="#attorneys" class="btn ghost" style="margin-top:32px">Meet Our Attorneys</a>
+    </div>
+  </div></div>
+</section>
+
+<!-- RESULTS (light) -->
+<section class="sec light" id="results">
+  <div class="wrap">
+    <div class="sechead reveal">
+      <div class="eyebrow"><span class="kicker">Representative Results</span></div>
+      <h2>A record built in the courtroom</h2>
+      <p>Verdicts and settlements from matters we have tried and resolved. These are the results that reputations, and outcomes, are made of.</p>
+    </div>
+    <div class="verdicts reveal">
+      <div class="verdict"><div class="vn"><em>$120M</em></div><div class="vd">Product liability trial against a global manufacturer over a defective industrial system.</div><div class="vt">Jury Verdict</div></div>
+      <div class="verdict"><div class="vn"><em>$85M</em></div><div class="vd">Securities fraud class action resolved on the eve of trial in federal court.</div><div class="vt">Settlement</div></div>
+      <div class="verdict"><div class="vn">Acquittal</div><div class="vd">Complete acquittal for an executive on all counts of a federal wire-fraud indictment.</div><div class="vt">Federal Trial</div></div>
+      <div class="verdict"><div class="vn"><em>$47M</em></div><div class="vd">Catastrophic injury recovery for a family after a commercial trucking collision.</div><div class="vt">Recovery</div></div>
+      <div class="verdict"><div class="vn">Reversed</div><div class="vd">Landmark reversal of an adverse judgment before the U.S. Court of Appeals, Second Circuit.</div><div class="vt">Appeal</div></div>
+      <div class="verdict"><div class="vn"><em>$31M</em></div><div class="vd">Breach-of-contract verdict for a technology company against a former business partner.</div><div class="vt">Jury Verdict</div></div>
+    </div>
+    <p class="disclaim">Prior results do not guarantee a similar outcome. Matters shown are representative and have been anonymized.</p>
+  </div>
+</section>
+
+<!-- ATTORNEYS -->
+<section class="sec" id="attorneys">
+  <div class="wrap">
+    <div class="sechead ctr reveal">
+      <div class="eyebrow"><span class="kicker">The Attorneys</span></div>
+      <h2>Lawyers you will actually be represented by</h2>
+      <p>Senior trial lawyers with the judgment that only comes from decades at the front of the courtroom.</p>
+    </div>
+    <div class="atgrid">
+      <div class="attorney reveal"><div class="imgwrap ph"><img src="https://randomuser.me/api/portraits/women/63.jpg" alt="Katherine R. Vane" onerror="this.style.display='none'"></div><h3>Katherine R. Vane</h3><div class="role">Managing Partner</div><div class="cred">Trial &amp; Appellate. J.D., Yale. Former federal clerk. Fellow, American College of Trial Lawyers.</div></div>
+      <div class="attorney reveal"><div class="imgwrap ph"><img src="https://randomuser.me/api/portraits/men/52.jpg" alt="David A. Sterling" onerror="this.style.display='none'"></div><h3>David A. Sterling</h3><div class="role">Founding Partner</div><div class="cred">Commercial Litigation. J.D., Columbia. Four decades of first-chair trial experience.</div></div>
+      <div class="attorney reveal"><div class="imgwrap ph"><img src="https://randomuser.me/api/portraits/men/36.jpg" alt="Marcus J. Elliott" onerror="this.style.display='none'"></div><h3>Marcus J. Elliott</h3><div class="role">Partner</div><div class="cred">White-Collar Defense. J.D., Harvard. Former Assistant U.S. Attorney, S.D.N.Y.</div></div>
+      <div class="attorney reveal"><div class="imgwrap ph"><img src="https://randomuser.me/api/portraits/women/71.jpg" alt="Elena Ruiz" onerror="this.style.display='none'"></div><h3>Elena Ruiz</h3><div class="role">Partner</div><div class="cred">Personal Injury &amp; Catastrophic Loss. J.D., NYU. Over $200M recovered for injured clients.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec testi">
+  <div class="wrap">
+    <div class="sechead ctr reveal" style="margin-bottom:44px"><div class="eyebrow"><span class="kicker">In Their Words</span></div></div>
+    <div class="tcarousel reveal">
+      <div class="tslide on"><p class="q">They tried a case three firms told me was unwinnable. And they won.</p><div class="who">A. Delgado</div><div class="whorole">General Counsel, Fortune 500 manufacturer</div></div>
+      <div class="tslide"><p class="q">Calm under fire and utterly relentless. Exactly who you want when the stakes are this high.</p><div class="who">Managing Partner</div><div class="whorole">Private equity firm</div></div>
+      <div class="tslide"><p class="q">After the accident, they treated my family with dignity and recovered far more than we thought possible.</p><div class="who">Former Client</div><div class="whorole">Catastrophic injury matter</div></div>
+      <div class="tdots">
+        <button class="tdot on" data-i="0" aria-label="1"></button>
+        <button class="tdot" data-i="1" aria-label="2"></button>
+        <button class="tdot" data-i="2" aria-label="3"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RECOGNITION -->
+<section class="sec tight">
+  <div class="wrap">
+    <div class="sechead ctr reveal" style="margin-bottom:44px"><div class="eyebrow"><span class="kicker">Recognition</span></div><h2 style="font-size:clamp(1.7rem,3.6vw,2.4rem)">Ranked among the country's leading trial firms</h2></div>
+    <div class="awards reveal">
+      <div class="award"><div class="an">Chambers USA</div><div class="al">Band 1, Litigation</div></div>
+      <div class="award"><div class="an">Best Lawyers</div><div class="al">18 attorneys listed</div></div>
+      <div class="award"><div class="an">Super Lawyers</div><div class="al">Top 100, New York</div></div>
+      <div class="award"><div class="an">Benchmark</div><div class="al">Litigation, Highly Recommended</div></div>
+      <div class="award"><div class="an">The American Lawyer</div><div class="al">Litigation Dept. of the Year, finalist</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact">
+  <div class="wrap"><div class="cgrid">
+    <div class="cinfo reveal">
+      <div class="eyebrow"><span class="kicker">Contact</span></div>
+      <h2>Request a confidential consultation</h2>
+      <p class="lead">Tell us briefly about your matter. A partner will personally review your request and respond promptly, in complete confidence.</p>
+      <div class="infoitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><div><div class="il">Office</div><div class="iv">Sterling &amp; Vane LLP, 620 Fifth Avenue, 40th Floor, New York, NY 10020</div></div></div>
+      <div class="infoitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.5-1.1a2 2 0 012.1-.5c.8.3 1.7.5 2.6.6a2 2 0 011.7 2z"/></svg><div><div class="il">Telephone</div><div class="iv">(212) 555 0100 &middot; available 24/7</div></div></div>
+      <div class="infoitem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg><div><div class="il">Email</div><div class="iv">intake@sterlingvane.com</div></div></div>
+    </div>
+    <div class="cform reveal">
+      <h3>Tell us about your matter</h3>
+      <p class="cf-sub">All submissions are confidential. Submitting this form does not create an attorney-client relationship.</p>
+      <div id="cformInner">
+        <div class="field"><label>Full name</label><input class="fin" id="cfName" placeholder="Your name"></div>
+        <div class="field"><label>Email</label><input class="fin" id="cfEmail" placeholder="you@email.com"></div>
+        <div class="field"><label>Phone</label><input class="fin" id="cfPhone" placeholder="(000) 000 0000" inputmode="tel"></div>
+        <div class="field"><label>Type of matter</label><select class="fin" id="cfType"><option value="">Select a practice area</option><option>Commercial Litigation</option><option>Personal Injury</option><option>White-Collar Defense</option><option>Employment Dispute</option><option>Appellate</option><option>Other</option></select></div>
+        <div class="field"><label>Brief description</label><textarea class="fin" id="cfMsg" placeholder="A few sentences about your situation"></textarea></div>
+        <button class="btn gold" id="cfSubmit" style="width:100%">Request Consultation</button>
+        <p class="cf-note">Confidential &middot; Reviewed personally by a partner</p>
+      </div>
+      <div class="cf-thanks" id="cfThanks">
+        <svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>
+        <h3 id="cfThanksTitle">Request received</h3>
+        <p class="cf-sub" id="cfThanksMsg" style="margin-top:10px"></p>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- FAQ -->
+<section class="sec tight" style="background:var(--panel)">
+  <div class="wrap">
+    <div class="sechead ctr reveal"><div class="eyebrow"><span class="kicker">Questions</span></div><h2 style="font-size:clamp(1.9rem,4vw,2.7rem)">Before you reach out</h2></div>
+    <div class="faqwrap reveal">
+      <div class="faq"><button>Is my consultation confidential?<span class="ic"></span></button><div class="ans"><p>Yes. Every inquiry is treated as strictly confidential. We understand that high-stakes matters demand discretion, and we protect it from the very first conversation.</p></div></div>
+      <div class="faq"><button>How are your fees structured?<span class="ic"></span></button><div class="ans"><p>It depends on the matter. Commercial and defense engagements are typically hourly or fixed-fee, while most personal injury cases are handled on a contingency basis, meaning no fee unless we recover for you. We will always be clear about cost before you commit.</p></div></div>
+      <div class="faq"><button>Do you handle matters outside New York?<span class="ic"></span></button><div class="ans"><p>Regularly. Our lawyers appear in state and federal courts across the country and in international arbitration, often admitted specially for a particular case.</p></div></div>
+      <div class="faq"><button>What should I prepare for a first meeting?<span class="ic"></span></button><div class="ans"><p>Simply a clear account of what happened and any key documents you have. You do not need to have it all organized. That is our job.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <div class="bn">Sterling &amp; Vane</div><div class="bt">Attorneys at Law</div>
+        <p>A New York trial firm for high-stakes disputes. Formidable in the courtroom, discreet everywhere else.</p>
+      </div>
+      <div><h4>Practice</h4><a href="#practice">Commercial Litigation</a><a href="#practice">Personal Injury</a><a href="#practice">White-Collar Defense</a><a href="#practice">Appellate</a></div>
+      <div><h4>Firm</h4><a href="#firm">The Firm</a><a href="#attorneys">Attorneys</a><a href="#results">Results</a><a href="#contact">Contact</a></div>
+      <div><h4>Office</h4><p style="color:var(--muted);font-size:.9rem;line-height:1.7">620 Fifth Avenue, 40th Floor<br>New York, NY 10020<br>(212) 555 0100</p></div>
+    </div>
+    <div class="fbottom">
+      <span>&copy; 2026 Sterling &amp; Vane LLP. Attorney advertising. Prior results do not guarantee a similar outcome.</span>
+      <span>Concept &amp; design by <a href="https://debashishkumarbora.github.io" target="_blank" rel="noopener">Debashish Kumar Bora</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="stickybar" id="stickybar">
+  <div class="st">Free consultation</div>
+  <a href="#contact" class="btn gold" style="padding:12px 20px">Request now</a>
+</div>
+<a class="democredit" href="https://debashishkumarbora.github.io" target="_blank" rel="noopener">Demo by <b>Debashish Kumar Bora</b></a>
+<script>
+(function(){
+"use strict";
+var $=function(s,c){return (c||document).querySelector(s);};
+var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+var header=$("#header"),sticky=$("#stickybar");
+function onScroll(){var y=window.pageYOffset;header.classList.toggle("solid",y>60);sticky.classList.toggle("show",y>760);}
+window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.08});
+$$(".reveal").forEach(function(el){io.observe(el);});
+
+var mm=$("#mobilemenu");
+$("#burger").addEventListener("click",function(){mm.classList.add("open");});
+$("#menuClose").addEventListener("click",function(){mm.classList.remove("open");});
+$$("#mobilemenu a").forEach(function(a){a.addEventListener("click",function(){mm.classList.remove("open");});});
+
+$$(".faq button").forEach(function(b){b.addEventListener("click",function(){b.parentElement.classList.toggle("open");});});
+
+/* testimonials */
+var slides=$$(".tslide"),dots=$$(".tdot"),ti=0,timer;
+function go(n){ti=(n+slides.length)%slides.length;slides.forEach(function(s,i){s.classList.toggle("on",i===ti);});dots.forEach(function(d,i){d.classList.toggle("on",i===ti);});}
+function auto(){timer=setInterval(function(){go(ti+1);},6000);}
+dots.forEach(function(d){d.addEventListener("click",function(){clearInterval(timer);go(+d.dataset.i);auto();});});
+if(slides.length>1)auto();
+
+/* contact form */
+$("#cfSubmit").addEventListener("click",function(){
+  var name=$("#cfName").value.trim(),email=$("#cfEmail").value.trim(),type=$("#cfType").value;
+  var ok=name && /.+@.+\..+/.test(email);
+  if(!ok||!type){
+    var note=$(".cf-note");note.style.color="var(--gold)";
+    note.textContent=!type?"Please select a type of matter":"Please add your name and a valid email";
+    setTimeout(function(){note.style.color="";note.textContent="Confidential \u00b7 Reviewed personally by a partner";},2200);
+    return;
+  }
+  $("#cformInner").style.display="none";
+  $("#cfThanksMsg").textContent="Thank you, "+name.split(" ")[0]+". Your "+type.toLowerCase()+" inquiry has been received in confidence. A partner will review it personally and respond within one business day.";
+  $("#cfThanks").classList.add("show");
+  $("#cfThanks").scrollIntoView({behavior:"smooth",block:"center"});
+});
+})();
+</script>
+</body>
+</html>
